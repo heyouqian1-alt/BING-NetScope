@@ -1,6 +1,6 @@
 # BING NetScope V1.1
 
-Windows 本地出口与 Google 地区诊断工具。项目根目录为 `E:\AIwork\01_项目\BING_NetScope`。免管理员权限，双击桌面 **BING NetScope**，或直接运行 `dist\BINGNetScope\BINGNetScope.exe`，保留同目录的 `_internal`。使用独立 Edge 探测时需要已安装的 Microsoft Edge。
+Windows 本地出口与 Google 地区诊断工具。源码仓库见 [heyouqian1-alt/BING-NetScope](https://github.com/heyouqian1-alt/BING-NetScope)，克隆后项目根目录即仓库目录。免管理员权限，双击桌面 **BING NetScope**，或直接运行 `dist\BINGNetScope\BINGNetScope.exe`，保留同目录的 `_internal`。发行包可到 Releases 下载。使用独立 Edge 探测时需要已安装的 Microsoft Edge。
 
 ## Zoog 全局与分流
 
