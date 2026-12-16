@@ -1,0 +1,28 @@
+# Build artifacts
+dist/
+build/
+work/
+output/
+*.spec.bak
+
+# Runtime data
+database/*.sqlite3
+database/*.sqlite3-*
+reports/
+*.log
+*.lock
+netscope.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
