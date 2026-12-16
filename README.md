@@ -2,6 +2,14 @@
 
 Windows 本地出口与 Google 地区诊断工具。源码仓库见 [heyouqian1-alt/BING-NetScope](https://github.com/heyouqian1-alt/BING-NetScope)，克隆后项目根目录即仓库目录。免管理员权限，双击桌面 **BING NetScope**，或直接运行 `dist\BINGNetScope\BINGNetScope.exe`，保留同目录的 `_internal`。发行包可到 Releases 下载。使用独立 Edge 探测时需要已安装的 Microsoft Edge。
 
+![主界面：出口 JP、Google 地区与公共 GeoIP 一致](assets/ui/dashboard-jp.png)
+
+> 界面截图使用演示数据生成（出口地址取文档保留段 `203.0.113.0/24` 等），不是任何人的真实检测记录。生成方式见 `work/demo_data.py` 与 `work/shots.py`。
+
+| 主界面：出口显示 CN 的冲突态 | 历史记录：按出口比较地区变化 |
+|---|---|
+| ![主界面冲突态](assets/ui/dashboard-cn.png) | ![历史记录窗口](assets/ui/history.png) |
+
 ## Zoog 全局与分流
 
 1. 未开启 Windows 静态代理时选 system。若仍保留 Astrill 的系统代理，但只想看系统路由，选 direct。direct 跳过应用代理，是否走 Zoog 由实际路由和 Zoog 分流规则决定。
