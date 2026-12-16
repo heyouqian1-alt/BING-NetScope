@@ -22,3 +22,9 @@
 - 首轮测试后修复 SQLite 句柄、拒绝握手的连接释放、切回原 IP 后缓存失效、托盘信号同步和增量打包校验问题。
 
 已知限制及各项实测状态见 TEST_REPORT.md。
+
+## 2026-12-16 开源发布
+
+- 首次开源发布到 GitHub: https://github.com/heyouqian1-alt/BING-NetScope (public, MIT License)
+- 发布范围: 源码 core/detectors/ui/database/tests + 文档; 构建产物 dist/、工作目录 work/、运行数据库与报告均不入库 (.gitignore)
+- 本地提交 2a5fa5e -> origin/main
